@@ -7,6 +7,11 @@
 5. [US01.05.01](#US010501)
 6. [US01.06.01](#US010601)
 7. [US01.07.01](#US010701)
+8. [US 02.01.01](#US020101)
+9. [US 02.02.01](#US020201)
+10. [US 02.03.01](#US020301)
+11. [US 03.01.01](#US030101)
+12. [US 03.02.01](#US030201)
 ## Format
 | UseCaseName |-------   |
 | ------: | :------ | 
@@ -105,4 +110,61 @@
 | Postcondition | The book is deleted|
 | Basic flow | 1. Owner clicks on book item in the list<br>2.System shows the page of the description of the book <br>3. Owner click on delete button<br>4. System prompts a warning to confirm <br>5. Owner confirms<br>6. The book is deleted|
 | Exceptions ||
+
+## US02.01.01
+| UseCaseName |CreateProfile|
+| ------: | :------ | 
+| Participating Actors | Owner/Borrower|
+| Goal | User creates a profile with a unique username and his contact information.|
+| Trigger | User clicks on sign up button|
+| Precondition | User in initial log in page |
+| Postcondition | Profile created|
+| Basic flow | 1. User clicks on sign up button<br>2.System shows the page for signing up <br>3. User enters unique username and contact information<br>4. System validates the information <br>5. Profile created|
+| Exceptions |4.1 The username is already been used<br>4.2 System prompts user to re-enter a username|
+
+## US02.02.01
+| UseCaseName |EditContactInformation|
+| ------: | :------ | 
+| Participating Actors | Owner/Borrower|
+| Goal | User edits the contact information in his profile|
+| Trigger | User clicks on edit contact information button|
+| Precondition | User in his profile page |
+| Postcondition | contact information edited|
+| Basic flow | 1. User clicks on edit contact information button<br>2.System shows the page for editing contact information <br>3. User enters new contact information<br>4. Contact information edited|
+| Exceptions ||
+
+## US02.03.01
+| UseCaseName |ViewProfile|
+| ------: | :------ | 
+| Participating Actors | Owner/Borrower|
+| Goal | User retrieves and shows the profile of a presented username|
+| Trigger | User clicks on view profile button|
+| Precondition | User knows the presented username |
+| Postcondition | System shows the profile|
+| Basic flow | 1. User clicks on view profile button<br>2.System shows the page for viewing other's profile <br>3. User enters a presented username<br>4. System shows the profile|
+| Exceptions |3.1 User enters a username that not exists<br>3.2 System prompts user to re-enter a username |
+
+## US03.01.01
+| UseCaseName |SearchByKeywords|
+| ------: | :------ | 
+| Participating Actors |Borrower|
+| Goal | To specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords.|
+| Trigger | Borrower clicks on search button|
+| Precondition | |
+| Postcondition | System shows the filtered books|
+| Basic flow | 1. User clicks on search button<br>2.System shows the page for searching books <br>3. User specifies keywords<br>4. System shows the filtered books|
+| Exceptions ||
+
+## US03.02.01
+| UseCaseName |SearchByStatus|
+| ------: | :------ | 
+| Participating Actors |Borrower|
+| Goal | To have search results to show each book not currently accepted or borrowed with its description, owner username, and status.|
+| Trigger | Borrower clicks on search button|
+| Precondition | |
+| Postcondition | System shows the filtered books|
+| Basic flow | 1. User clicks on search button<br>2.System shows the page for searching books <br>3. User specifies status<br>4. System shows the filtered books|
+| Exceptions ||
+
+
 

@@ -21,4 +21,4 @@
 | Precondition | User have the book to handover at hand |
 | Postcondition | Book is denoted to be borrowed |
 | Basic flow | 1. Owner scan by book ISBN code<br>2. Book is denoted to be borrowed<br>3. Owner successfully borrowed the book. |
-| Exceptions | 2.1 Owner did not successfully scanned the ISBN code.<br>2.2 System displays an error and prompts user to re-scan.<br> System displays an error saying that the book cannot be borrowed. |
+| Exceptions | 2.1 Owner did not successfully scanned the ISBN code.<br>2.2 System displays an error and prompts user to re-scan.<br> 2.3 System displays an error saying that the book cannot be borrowed. |

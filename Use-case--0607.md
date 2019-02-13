@@ -35,12 +35,12 @@
 | Exceptions | 2.1 System displays an error and prompts user to re-scan.<br>2.2 System displays an error saying that the book cannot be borrowed.|
 
 ## US06.03.01
-| UseCaseName |HandOverBook   |
+| UseCaseName |ViewListBorrowed   |
 | ------: | :------ | 
-| Participating Actors | Owner |
-| Goal | Hand over a book by scanning the book ISBN code and denoting the book as borrowed. |
-| Trigger | Owner scan by book ISBN code |
-| Precondition | Owner have the book to hand over at hand |
-| Postcondition | Book is denoted to be borrowed |
-| Basic flow | 1. Owner scan by book ISBN code<br>2. Book is denoted to be borrowed<br>3. Owner successfully borrowed the book. |
-| Exceptions | 2.1 Owner did not successfully scanned the ISBN code.<br>2.2 System displays an error and prompts user to re-scan.<br> 2.3 System displays an error saying that the book cannot be borrowed. |
+| Participating Actors | Borrower |
+| Goal | View a list of books the borrower is borrowing, each book with its description and owner username. |
+| Trigger | Borrower presses the button of "View my Borrow List" |
+| Precondition | Borrower is at the page of pressing the button |
+| Postcondition | List of book borrowed from the borrow is displayed |
+| Basic flow | 1. Borrower presses the button of "View my Borrow List"<br>2. The borrow see a list of books the borrower is borrowing, each book with its description and owner username. |
+| Exceptions | |

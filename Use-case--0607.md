@@ -1,16 +1,10 @@
 # Table of Contents
 0. [Format](#format)  
 1. [US06.01.01](#US060101)
-## Format
-| UseCaseName |-------   |
-| ------: | :------ | 
-| Participating Actors | ------ |
-| Goal | ------ |
-| Trigger | ------ |
-| Precondition | ------ |
-| Postcondition | ------ |
-| Basic flow | ------ |
-| Exceptions | ------ |
+2. [US06.02.01](#US060201)
+3. [US06.03.01](#US060301)
+4. [US07.01.01](#US070101)
+5. [US07.02.01](#US070201)
 
 ## US06.01.01
 | UseCaseName |HandOvermyBook   |

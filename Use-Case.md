@@ -13,7 +13,7 @@
 | Exceptions | ------ |
 
 ## US01.01.01
-| UseCaseName |Add a book   |
+| UseCaseName |AddBook   |
 | ------: | :------ | 
 | Participating Actors | user |
 | Goal | add a book to books with a clear, suitable description (at least title, author, and ISBN).|

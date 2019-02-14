@@ -2,7 +2,7 @@
 
 ### Login Page
 
-the page that allows users to login.
+A page that allows users to login.
 
 ### Search
 
@@ -26,41 +26,61 @@ Scan the ISBN code to find a book.
 
 ### ISBN code 
 
-A International Standard Book Number code that uniquely identifies a book
+A International Standard Book Number code that uniquely identifies a book.
 
-### Owned Book
+### Borrower
 
-Book owned by a user
+A user who borrows or attempts to borrow books.
 
 ### Borrowed Book
 
-Book borrowed by a user
+Book borrowed by a user.
+
+### Borrowed List
+
+A list of borrowed book by a borrower.
 
 ### Wish List
 
-A list of books a user would like to request from other users
+A list of books a borrower is requesting from other users. The request is still waiting for the owner's respond.
 
-### Borrow Request List
+### Owner
 
-A list of books that are requested by other users.
+A use who owns book(s).
+
+### Owned Book
+
+Book owned by a user.
+
+### Lent Book
+
+Book lent by a user.
+
+### Request List
+
+A list of books that are requested by other users. Owner need to accept or reject a request.
 
 ### Borrow Request
 
-A request to borrow book(s) from other users
+A request to borrow book(s) from other users.
 
 ### Accept
 
-Accept the borrow request from other users
+Accept the borrow request from other users.
+
+### Reject
+
+Reject the borrow request from other users.
 
 ### Return
 
-Action that return a book to its owner
+Action that return a book to its owner.
 
 ### Meet Point
 
-A geolocation set by users to indicate the desired meet up place in order to borrow/return books
+A geolocation set by users to indicate the desired meet up place in order to borrow/return books.
 
-### WoW
+### WoW Features
 
 ### Trending
 

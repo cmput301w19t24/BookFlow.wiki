@@ -104,5 +104,6 @@ The rate of a user as an owner that indicates the reputation of the user, scaled
 ## Competitive products:
 
 BookShare: https://www.bookshare.org/
+
 CELA Book Share:http://iguana.celalibrary.ca/iguana/www.main.cls?surl=CELA-bookshare
 

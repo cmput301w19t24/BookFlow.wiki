@@ -60,5 +60,23 @@ Action that return a book to its owner
 
 A geolocation set by users to indicate the desired meet up place in order to borrow/return books
 
+### WoW
+
+### Trending
+
+A page that shows the most popular books in the recent time.
+
+### Localization
+
+Multi-language support.
+
+### Borrower Rating
+
+The rate of a user as a borrower that indicates the reputation of the user , scaled in 0.0 - 5.0.
+
+### Owner Rating
+
+The rate of a user as an owner that indicates the reputation of the user, scaled in 0.0 - 5.0.
+
 
 # Information Sources

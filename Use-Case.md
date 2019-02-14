@@ -22,6 +22,7 @@
 | Postcondition | ------ |
 | Basic flow | ------ |
 | Exceptions | ------ |
+| Rationale | ------ |
 
 ## US01.01.01
 | UseCaseName |AddBook   |
@@ -33,6 +34,7 @@
 | Postcondition | Book is added to books |
 | Basic flow | 1. Owner clicks add book button<br>2. Fill in title, author and ISBN<br>3. Book is added to books |
 | Exceptions | 2.1 Owner enters invalid infos<br>2.2 System displays an error and prompts user to re-enter infos |
+| Rationale | User can add a book to his collection. |
 
 ## US01.02.01
 | UseCaseName |ViewBookDescription   |
@@ -44,17 +46,7 @@
 | Postcondition | System prompts a window and show the description|
 | Basic flow | 1. Owner clicks on view description button<br>2. System shows the description |
 | Exceptions | |
-
-## US01.02.01
-| UseCaseName |ViewBookDescription   |
-| ------: | :------ | 
-| Participating Actors | Owner|
-| Goal | Get the book description by scanning it off the book (at least the ISBN).|
-| Trigger | Owner clicks on view description button|
-| Precondition | Owner wants to view description and the book has description |
-| Postcondition | System prompts a window and show the description|
-| Basic flow | 1. Owner clicks on view description button<br>2. System shows the description |
-| Exceptions | |
+| Rationale | User do not have to manually add information about the book. |
 
 ## US01.03.01
 | UseCaseName |SetStatus|
@@ -65,7 +57,7 @@
 | Precondition | User wants to set the status |
 | Postcondition | The status of the book is changed|
 | Basic flow | 1. User clicks on set status spinner view<br>2. System provides options for user to choose<br>3. User choose an option<br>4. User clicks set status button<br>5. The status of the book is changed |
-| Exceptions | |
+| Exceptions | user can know the status of a book. |
 
 ## US01.04.01
 | UseCaseName |ViewBookList|
@@ -77,6 +69,7 @@
 | Postcondition | System show the list of books|
 | Basic flow | 1. Owner clicks on view book list button<br>2. System jumps to a new activity showing the list of books|
 | Exceptions |1.1 Owner doesn't have books<br>1.2 System shows a message "You don't have books" |
+| Rationale | user can know the status of his books |
 
 ## US01.05.01
 | UseCaseName |ViewBookListFilteredByStatus|
@@ -88,6 +81,7 @@
 | Postcondition | System show the list of books filtered|
 | Basic flow | 1. Owner clicks on filter spinner view<br>2. System provides options for user to choose<br>3. Owner chooses the option<br>4. Owner clicks on status filter button<br>5. System jumps to a new activity showing the list of books filtered|
 | Exceptions ||
+| Rationale | User can obtain the information faster |
 
 ## US01.06.01
 | UseCaseName |EditBookDescription|
@@ -99,6 +93,7 @@
 | Postcondition | The description of book is edited|
 | Basic flow | 1. Owner clicks on book item in the list<br>2.System shows a new page showing the description of the book <br>3. Owner click on edit button<br>4. System shows a new page for editing the description <br>5. Owner edits the description and confirm<br>6. The description of the book is edited|
 | Exceptions |5.1 Owner enters an invalid description<br>5.2 System displays an error and prompts user to re-enter infos|
+| Rationale | Owner is able to modify the description. |
 
 ## US01.07.01
 | UseCaseName |DeleteBook|
@@ -110,6 +105,7 @@
 | Postcondition | The book is deleted|
 | Basic flow | 1. Owner clicks on book item in the list<br>2.System shows the page of the description of the book <br>3. Owner click on delete button<br>4. System prompts a warning to confirm <br>5. Owner confirms<br>6. The book is deleted|
 | Exceptions ||
+| Rationale | Owner can delete his book if the book is lost or the owner plans not to share the book. |
 
 ## US02.01.01
 | UseCaseName |CreateProfile|
@@ -121,6 +117,7 @@
 | Postcondition | Profile created|
 | Basic flow | 1. User clicks on sign up button<br>2.System shows the page for signing up <br>3. User enters unique username and contact information<br>4. System validates the information <br>5. Profile created|
 | Exceptions |4.1 The username is already been used<br>4.2 System prompts user to re-enter a username|
+| Rationale | User can be found easily. |
 
 ## US02.02.01
 | UseCaseName |EditContactInformation|
@@ -132,6 +129,7 @@
 | Postcondition | contact information edited|
 | Basic flow | 1. User clicks on edit contact information button<br>2.System shows the page for editing contact information <br>3. User enters new contact information<br>4. Contact information edited|
 | Exceptions ||
+| Rationale | User can change his profile information. |
 
 ## US02.03.01
 | UseCaseName |ViewProfile|
@@ -143,6 +141,7 @@
 | Postcondition | System shows the profile|
 | Basic flow | 1. User clicks on view profile button<br>2.System shows the page for viewing other's profile <br>3. User enters a presented username<br>4. System shows the profile|
 | Exceptions |3.1 User enters a username that not exists<br>3.2 System prompts user to re-enter a username |
+| Rationale | User can find other users easily |
 
 ## US03.01.01
 | UseCaseName |SearchByKeywords|
@@ -154,6 +153,7 @@
 | Postcondition | System shows the filtered books|
 | Basic flow | 1. User clicks on search button<br>2.System shows the page for searching books <br>3. User specifies keywords<br>4. System shows the filtered books|
 | Exceptions ||
+| Rationale | User can find the relevant book with ease. |
 
 ## US03.02.01
 | UseCaseName |SearchByStatus|
@@ -165,6 +165,7 @@
 | Postcondition | System shows the filtered books|
 | Basic flow | 1. User clicks on search button<br>2.System shows the page for searching books <br>3. User specifies status<br>4. System shows the filtered books|
 | Exceptions ||
+| Rationale | User can know whether a book is available or not. |
 
 
 

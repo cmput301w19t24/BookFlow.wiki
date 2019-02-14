@@ -18,6 +18,7 @@
 | Postcondition | ------ |
 | Basic flow | ------ |
 | Exceptions | ------ |
+| Rationale | ------ |
 
 ## US04.01.01
 | UseCaseName |RequestBook  |
@@ -29,6 +30,7 @@
 | Postcondition | Owner is sent a book request<br>Pending book request is added to Borrower's list of requested books |
 | Basic flow | 1. System prompts for book name<br>2. Borrower enters name of book<br>3. System shows list of book that matches the name entered<br>4. Borrower selects the desired book<br>5. System displays description of selected book<br>6. Borrower confirms that they want to request the selected book<br>7. Pending request is added to Borrower's list of requested books<br>8. Owner is sent a book request |
 | Exceptions | 3. No matching books found<br>3.1 indicate that no books found<br>3.2 reprompt user for a different book name<br>6. Borrower does not want the selected book<br>6.1 System returns to the page displaying the list of matching books |
+| Rationale | Borrower needs to send a request for a book. |
 
 ## US04.02.01
 | UseCaseName |ViewSentRequests   |

@@ -1,2 +1,14 @@
-This page is the initial page when app starts. Ask user to login or sign up.<br>
-![](https://user-images.githubusercontent.com/35707622/52777978-317f3980-3002-11e9-83ed-5f60d3ab2bed.jpg)
+
+![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/loginPage.jpg)
+
+The initial page when app starts. <br>
+Ask user to login or sign up. To login, user needs to input username and password.<br>
+
+![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/signupPage.png)
+
+Sign up page.<br>
+To sign up, user needs to input username,password,e-mail address and phone number.<br>
+
+![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/Main.png)
+
+User main page.<br>

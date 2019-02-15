@@ -65,7 +65,8 @@
 | Precondition | User wants to set the status |
 | Postcondition | The status of the book is changed|
 | Basic flow | 1. User clicks on set status spinner view<br>2. System provides options for user to choose<br>3. User choose an option<br>4. User clicks set status button<br>5. The status of the book is changed |
-| Exceptions | user can know the status of a book. |
+| Exceptions |  |
+| Rationale | user can know the status of a book. |
 | Story Point | 1 |
 | Deliver Time | Part 4 |
 

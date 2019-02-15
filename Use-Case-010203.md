@@ -80,7 +80,7 @@
 | Postcondition | System show the list of books|
 | Basic flow | 1. Owner clicks on view book list button<br>2. System jumps to a new activity showing the list of books|
 | Exceptions |1.1 Owner doesn't have books<br>1.2 System shows a message "You don't have books" |
-| Rationale | user can know the status of his books |
+| Rationale | User wants to view all his books. |
 | Story Point | 2 |
 | Deliver Time | Part 4 |
 
@@ -94,8 +94,8 @@
 | Precondition | Owner is viewing the list of books |
 | Postcondition | System show the list of books filtered|
 | Basic flow | 1. Owner clicks on filter spinner view<br>2. System provides options for user to choose<br>3. Owner chooses the option<br>4. Owner clicks on status filter button<br>5. System jumps to a new activity showing the list of books filtered|
-| Exceptions ||
-| Rationale | User can obtain the information faster |
+| Exceptions |  |
+| Rationale | User can obtain the status information faster |
 | Story Point | 1 |
 | Deliver Time | Part 4 |
 
@@ -110,7 +110,7 @@
 | Postcondition | The description of book is edited|
 | Basic flow | 1. Owner clicks on book item in the list<br>2.System shows a new page showing the description of the book <br>3. Owner click on edit button<br>4. System shows a new page for editing the description <br>5. Owner edits the description and confirm<br>6. The description of the book is edited|
 | Exceptions |5.1 Owner enters an invalid description<br>5.2 System displays an error and prompts user to re-enter infos|
-| Rationale | Owner is able to modify the description. |
+| Rationale | Owner wants to modify the description. |
 | Story Point | 2 |
 | Deliver Time | Part 4 |
 
@@ -140,7 +140,7 @@
 | Postcondition | Profile created|
 | Basic flow | 1. User clicks on sign up button<br>2.System shows the page for signing up <br>3. User enters unique username and contact information<br>4. System validates the information <br>5. Profile created|
 | Exceptions |4.1 The username is already been used<br>4.2 System prompts user to re-enter a username|
-| Rationale | User can be found easily. |
+| Rationale | User wants to upload his information, so that he can be found by others easily. |
 | Story Point | 3 |
 | Deliver Time | Part 4 |
 
@@ -203,6 +203,5 @@
 | Rationale | User can know whether a book is available or not. |
 | Story Point | 3 |
 | Deliver Time | Part 4 |
-
 
 

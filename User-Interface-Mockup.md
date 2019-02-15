@@ -52,7 +52,7 @@ User could search for a certain book and user on this page. User could enter key
 ![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/UserProfile.png)
 
 User profile.<br>
-User profile shows username, e-mail adress, phone number and brief description.<br>
+User profile shows username, user ratings, e-mail address, phone number and brief description.<br>
 
 ![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/map.png)
 

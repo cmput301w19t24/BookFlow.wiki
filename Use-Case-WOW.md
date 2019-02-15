@@ -79,5 +79,3 @@
 | Rationale | Borrower wants to review an owner about the quality of the sharing. |
 | Story Point | 4 |
 | Deliver Time | Part 5 |
-
-## US01.02.02

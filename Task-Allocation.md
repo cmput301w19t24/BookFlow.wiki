@@ -22,6 +22,12 @@ This page records the task allocation among our team members.
 * User Interface Design and storyboard draw-up;
 * User Interface Mockup.
 
+## Jinming Wang (jinming4)
+
+* Use Case 0809;
+* User Interface Design for Location and Photograph;
+* Screen Connection description.
+
 
 ## Part 3
 

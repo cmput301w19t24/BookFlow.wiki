@@ -1,1 +1,1 @@
-![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/Storyboard.png?raw=true)
+![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/StroyBoardPart2.png)

@@ -1,2 +1,5 @@
-## [Storyboard](/cmput301w19t24/BookFlow/wiki/Storyboard)  
-## [Use Case](/cmput301w19t24/BookFlow/wiki/Use-Case)
+## [User Story](/cmput301w19t24/BookFlow/wiki/Storyboard)  
+## [Use Case 01 02 03](/cmput301w19t24/BookFlow/wiki/Use-Case-010203)
+## [Use Case 04 05](/cmput301w19t24/BookFlow/wiki/Use-Case-0405)
+## [Use Case 06 07](/cmput301w19t24/BookFlow/wiki/Use-Case-0607)
+## [Use Case 08 09](/cmput301w19t24/BookFlow/wiki/Use-Case-0809)

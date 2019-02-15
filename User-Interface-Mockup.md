@@ -12,3 +12,49 @@ To sign up, user needs to input username,password,e-mail address and phone numbe
 ![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/Main.png)
 
 User main page.<br>
+Show list of user's books and user's borrowings.<br>
+
+![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/Notification.png)
+
+Notification page.<br>
+Show list of notifications. Each item shows the username and date of notifications.
+
+![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/ScanISBNCode.png)
+
+ScanISBNCode page.<br>
+User could scan ISBN on this page.
+
+![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/Screen%20Shot%202019-02-14%20at%205.11.39%20PM.png)
+
+EditBook page.<br>
+User could edit or delete his books on this page.<br>
+User could edit description, status and current borrower of the book.<br>
+
+![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/Screen%20Shot%202019-02-14%20at%205.11.52%20PM.png)
+
+Addbook page.<br>
+User could add a book to his books.<br>
+User needs to enter title, author and ISBN code. User could add a picture to the book<br>
+
+![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/Screen%20Shot%202019-02-14%20at%205.12.42%20PM.png)
+
+Upload dialog.<br>
+The dialog shows up after user clicking on upload icon in Addbook page.<br>
+User could select file to upload.<br>
+
+![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/Screen%20Shot%202019-02-14%20at%205.13.07%20PM.png)
+
+Search page.<br>
+User could search for a certain book on this page. User could enter keywords and filter by status.<br>
+
+![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/UserProfile.png)
+
+User profile.<br>
+User profile shows username, e-mail adress, phone number and brief description.<br>
+
+![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/map.png)
+
+Map page.<br>
+Map page shows locations to borrow books.<br>
+
+

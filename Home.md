@@ -1,6 +1,6 @@
 Welcome to the BookFlow wiki!
 
-Team members:
+Team members
 
 shengyao
 

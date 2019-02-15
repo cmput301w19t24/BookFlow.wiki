@@ -16,6 +16,12 @@ This page records the task allocation among our team members.
 * User Interface Design and storyboard draw-up;
 * Discussion on WOW features.
 
+### Yuhan Ye (yyhnmn)
+
+* Use Case 010203;
+* User Interface Design and storyboard draw-up;
+* User Interface Mockup.
+
 
 ## Part 3
 

@@ -1,5 +1,4 @@
-# Table of Contents
-0. [Format](#format)  
+# Table of Contents 
 1. [US 04.01.01](#US040101)
 2. [US 04.02.01](#US040201)
 3. [US 04.03.01](#US040301)
@@ -8,20 +7,6 @@
 6. [US 05.02.01](#US050201)
 7. [US 05.03.01](#US050301)
 8. [US 05.04.01](#US050401)
-## Format
-| UseCaseName |-------   |
-| ------: | :------ | 
-| Participating Actors | ------ |
-| Goal | ------ |
-| Trigger | ------ |
-| Precondition | ------ |
-| Postcondition | ------ |
-| Basic flow | ------ |
-| Exceptions | ------ |
-| Rationale | ------ |
-| Story Point | ------ |
-| Deliver Time | ------ |
-
 
 ## US04.01.01
 | UseCaseName |RequestBook  |

@@ -82,21 +82,21 @@ A geolocation set by users to indicate the desired meet up place in order to bor
 
 ### WoW Features
 
-### Trending
-
-A page that shows the most popular books in the recent time.
-
-### Localization
-
-Multi-language support.
-
 ### Borrower Rating
 
 The rate of a user as a borrower that indicates the reputation of the user , scaled in 0.0 - 5.0.
 
+### Borrower Review
+
+The review received by a borrower, written by an owner.
+
 ### Owner Rating
 
 The rate of a user as an owner that indicates the reputation of the user, scaled in 0.0 - 5.0.
+
+### Owner Review
+
+The review received by an owner, written by a borrower.
 
 
 # Information Sources

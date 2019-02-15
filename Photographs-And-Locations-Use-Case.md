@@ -8,6 +8,7 @@
 | Postcondition | The book photograh is changed to the one chosen by the user |
 | Basic flow | 1. Click on add photograph button<br>2. Show phone directories and let the user to choose photographs<br>3. some image files are selected by the user<br>4. User click add button<br>t.the new photographs are added to the photograph list |
 | Exceptions | 3.1 selected files are not all image files |
+| Rationale | User wants to add a photograph to a book. |
 
 ## US08.02.01
 | UseCaseName | DeletePhotograph |

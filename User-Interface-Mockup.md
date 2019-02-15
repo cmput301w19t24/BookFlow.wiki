@@ -36,12 +36,6 @@ Addbook page.<br>
 User could add a book to his books.<br>
 User needs to enter title, author and ISBN code. User could add a picture to the book<br>
 
-![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/Screen%20Shot%202019-02-14%20at%205.12.42%20PM.png)
-
-Upload dialog.<br>
-The dialog shows up after user clicking on upload icon in Addbook page.<br>
-User could select file to upload.<br>
-
 ![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/Screen%20Shot%202019-02-14%20at%205.13.07%20PM.png)
 
 Search page.<br>

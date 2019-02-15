@@ -42,6 +42,8 @@
 | Postcondition | System displays a list of all the books that the borrower has requested |
 | Basic flow | 1. System displays a list of all the books that the borrower has requested  |
 | Exceptions | 1. Borrower has not requested any books<br>2. System indicates that Borrower has no requested books |
+| Rationale | Borrower wants to see all the books he have requested. |
+
 
 ## US04.03.01
 | UseCaseName |RequestNotification   |
@@ -53,6 +55,7 @@
 | Postcondition | Owner is notified that one of their books has been requested  |
 | Basic flow | 1. Owner is notified that one of their books has been requested |
 | Exceptions | ------ |
+| Rationale | Owner wants to be notified if his book is being requested. |
 
 ## US04.04.01
 | UseCaseName |ViewReceivedRequestsForBook   |
@@ -64,6 +67,7 @@
 | Postcondition | System displays a list of requests for the selected book |
 | Basic flow | 1. System displays list of requests for the selected book |
 | Exceptions | ------ |
+| Rationale | Owner wants to see all the requests for a selected book so he can pick one to accept. |
 
 ## US05.01.01
 | UseCaseName |AcceptBookRequest   |
@@ -75,6 +79,8 @@
 | Postcondition | Status of book is changed to borrowed<br>All other requests for the book are declined |
 | Basic flow | 1. Owner selects a request from the list and chooses to accept it<br>2.  The status of book is changed to borrowed<br>3. All other requests for the book are declined |
 | Exceptions | ------ |
+| Rationale | Owner want to accept a request. |
+
 
 ## US05.02.01
 | UseCaseName |DeclineBookRequest   |
@@ -86,6 +92,7 @@
 | Postcondition | Request is removed from the list of requests |
 | Basic flow | 1. Owner selects a request from the list and chooses to decline it<br>2. The request is removed from the list of requests |
 | Exceptions | ------ |
+| Rationale | Owner wants to decline a book request. |
 
 ## US05.03.01
 | UseCaseName |AcceptNotification   |

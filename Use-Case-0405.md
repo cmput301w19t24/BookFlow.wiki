@@ -54,7 +54,7 @@
 | Precondition | Owner is authenitcated |
 | Postcondition | Owner is notified that one of their books has been requested  |
 | Basic flow | 1. Owner is notified that one of their books has been requested |
-| Exceptions | ------ |
+| Exceptions |  |
 | Rationale | Owner wants to be notified if his book is being requested. |
 
 ## US04.04.01
@@ -66,7 +66,7 @@
 | Precondition | Owner is authenticated<br>Owner has selected one of their books from their list of books |
 | Postcondition | System displays a list of requests for the selected book |
 | Basic flow | 1. System displays list of requests for the selected book |
-| Exceptions | ------ |
+| Exceptions |  |
 | Rationale | Owner wants to see all the requests for a selected book so he can pick one to accept. |
 
 ## US05.01.01
@@ -78,7 +78,7 @@
 | Precondition | Owner Authenticated<br>Owner has opened the list of requests for a book |
 | Postcondition | Status of book is changed to borrowed<br>All other requests for the book are declined |
 | Basic flow | 1. Owner selects a request from the list and chooses to accept it<br>2.  The status of book is changed to borrowed<br>3. All other requests for the book are declined |
-| Exceptions | ------ |
+| Exceptions | |
 | Rationale | Owner want to accept a request. |
 
 
@@ -91,7 +91,7 @@
 | Precondition | Owner Authenticated<br> Owner has opened the list of requests for a book |
 | Postcondition | Request is removed from the list of requests |
 | Basic flow | 1. Owner selects a request from the list and chooses to decline it<br>2. The request is removed from the list of requests |
-| Exceptions | ------ |
+| Exceptions |  |
 | Rationale | Owner wants to decline a book request. |
 
 ## US05.03.01
@@ -103,7 +103,7 @@
 | Precondition | Borrower Authenticated |
 | Postcondition | Borrower is notified that one of their requests has been accepted |
 | Basic flow | 1. Owner accepts a book request from a borrower<br>2. Borrower is notified that one of their requests has been accepted |
-| Exceptions | ------ |
+| Exceptions |  |
 | Rationale | Borrower wants to be notified once one of his book request is accepted. |
 
 ## US05.04.01
@@ -115,6 +115,6 @@
 | Precondition | Borrower Authenticated<br>Borrower has opened up their list of requests |
 | Postcondition | System displays list of accepted requests |
 | Basic flow | 1. Borrower opens list of book requests<br> 2. System displays list of book requests<br>3. Borrower filters list by accepted<br>4. System displays list of accepted requests  |
-| Exceptions | ------ |
+| Exceptions |  |
 | Rationale | Borrower wants to see all the accepted requests. |
 

@@ -24,6 +24,14 @@ Show list of notifications. Each item shows the username and date of notificatio
 ScanISBNCode page.<br>
 User could scan ISBN on this page.
 
+![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/isbnowner.png)
+
+Owner could hand over a book by scanning the book ISBN code and denoting the book as borrowed.<br>
+
+![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/isbnborrower.png)
+
+Borrower could receive an accepted book by scanning the book ISBN code and confirm he has borrowed it.<br>
+
 ![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/Screen%20Shot%202019-02-14%20at%205.11.39%20PM.png)
 
 Book detail page.<br>

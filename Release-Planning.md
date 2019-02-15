@@ -1,1 +1,1 @@
-to do
+User story 01 - 09 will be finished before project part 4, and the WOW feature (US10) will be finished before part 5. Please see the "Deliver Time" and "Story Point" under each use case for more information.

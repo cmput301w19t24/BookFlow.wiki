@@ -53,6 +53,7 @@ User could search for a certain book and user on this page. User could enter key
 
 User profile.<br>
 User profile shows username, user ratings, e-mail address, phone number and brief description.<br>
+There are also reviews from other users.<br>
 
 ![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/map.png)
 

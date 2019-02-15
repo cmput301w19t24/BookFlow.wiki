@@ -17,6 +17,9 @@
 | Basic flow | 1. Owner presses "Hand Over my Book" button <br>2. Owner scans by book ISBN code<br>3. Book is denoted to be borrowed |
 | Exceptions | 2.1 System displays an error and prompts user to re-scan.<br> 2.2 System displays an error saying that the book cannot be borrowed. |
 | Rationale | Owner wants a fast and easy way to hand over a book. |
+| Story Point | 3 |
+| Deliver Time | Part 4 |
+
 
 ## US06.02.01
 | UseCaseName |BorrowBook   |
@@ -29,6 +32,9 @@
 | Basic flow | 1.Borrower presses the button "Confirm Borrow"2. Borrower scans by book ISBN code<br>3. The book is confirmed to be borrowed by the borrower|
 | Exceptions | 2.1 System displays an error and prompts user to re-scan.<br>2.2 System displays an error saying that the book cannot be borrowed.|
 | Rationale | Borrower wants a fast and easy way to receive a book. |
+| Story Point | 3 |
+| Deliver Time | Part 4 |
+
 
 ## US06.03.01
 | UseCaseName |ViewListBorrowed   |
@@ -41,6 +47,9 @@
 | Basic flow | 1. Borrower presses the button of "View my Borrow List"<br>2. The borrow see a list of books the borrower is borrowing, each book with its description and owner username. |
 | Exceptions | |
 | Rationale | Borrower wants to know all the books he is currently borrowing. |
+| Story Point | 2 |
+| Deliver Time | Part 4 |
+
 
 ## US07.01.01
 | UseCaseName |ReturnBook   |
@@ -53,6 +62,9 @@
 | Basic flow | 1. Borrower press the button "Return Book"<br>2. Borrower scans by book ISBN code<br>3. The book is denoted as available |
 | Exceptions | 2.1 System displays an error and prompts user to re-scan.|
 | Rationale | Borrower wants a fast and easy way to return a book. |
+| Story Point | 2 |
+| Deliver Time | Part 4 |
+
 
 ## US07.02.01
 | UseCaseName |ReceivemyBook   |
@@ -65,3 +77,5 @@
 | Basic flow | 1. Owner presses "Confirm Received" button <br>2. Owner scans by book ISBN code<br>3. Book is confirmed to be available |
 | Exceptions | 2.1 System displays an error and prompts user to re-scan. |
 | Rationale | Owner wants a fast and easy way to retrieve a book. |
+| Story Point | 2 |
+| Deliver Time | Part 4 |

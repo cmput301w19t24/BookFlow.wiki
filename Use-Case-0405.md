@@ -104,6 +104,7 @@
 | Postcondition | Borrower is notified that one of their requests has been accepted |
 | Basic flow | 1. Owner accepts a book request from a borrower<br>2. Borrower is notified that one of their requests has been accepted |
 | Exceptions | ------ |
+| Rationale | Borrower wants to be notified once one of his book request is accepted. |
 
 ## US05.04.01
 | UseCaseName |ViewAcceptedBooks   |
@@ -115,4 +116,5 @@
 | Postcondition | System displays list of accepted requests |
 | Basic flow | 1. Borrower opens list of book requests<br> 2. System displays list of book requests<br>3. Borrower filters list by accepted<br>4. System displays list of accepted requests  |
 | Exceptions | ------ |
+| Rationale | Borrower wants to see all the accepted requests. |
 

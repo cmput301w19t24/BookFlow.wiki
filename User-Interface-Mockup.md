@@ -26,7 +26,7 @@ User could scan ISBN on this page.
 
 ![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/Screen%20Shot%202019-02-14%20at%205.11.39%20PM.png)
 
-EditBook page.<br>
+Book detail page.<br>
 User could edit or delete his books on this page.<br>
 User could edit description, status and current borrower of the book.<br>
 

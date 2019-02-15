@@ -49,7 +49,7 @@ User needs to enter title, author and ISBN code. User could add a picture to the
 Search page.<br>
 User could search for a certain book and user on this page. User could enter keywords and filter by status.<br>
 
-![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/UserProfile.png)
+![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/profilepage.png)
 
 User profile.<br>
 User profile shows username, user ratings, e-mail address, phone number and brief description.<br>

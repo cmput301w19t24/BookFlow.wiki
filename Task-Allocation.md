@@ -10,10 +10,15 @@ This page records the task allocation among our team members.
 * Story Point estimation.
 
 
+### Shengyao Lu (sluxsr)
+
+* Use Case 0607;
+* User Interface Design and storyboard draw-up;
+* Discussion on WOW features.
+
 
 ## Part 3
 
 ## Part 4
 
 ## Part 5
-

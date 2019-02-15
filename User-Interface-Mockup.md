@@ -45,7 +45,7 @@ User could select file to upload.<br>
 ![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/Screen%20Shot%202019-02-14%20at%205.13.07%20PM.png)
 
 Search page.<br>
-User could search for a certain book on this page. User could enter keywords and filter by status.<br>
+User could search for a certain book and user on this page. User could enter keywords and filter by status.<br>
 
 ![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/UserProfile.png)
 

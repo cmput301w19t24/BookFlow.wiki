@@ -28,6 +28,12 @@ This page records the task allocation among our team members.
 * User Interface Design for Location and Photograph;
 * Screen Connection description.
 
+### Justin Liew (jliew)
+
+* Use Case 0405;
+* User Interface Design and storyboard draw-up;
+
+
 
 ## Part 3
 

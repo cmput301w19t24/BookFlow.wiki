@@ -19,6 +19,7 @@
 | Postcondition | All selected photographs are removed from photograph list |
 | Basic flow | 1. Click on delete photograph button<br>2. List all attached photographs and let the user choose photographs<br>3. Some photographs are selected by the user<br>4. User click delete button<br>5. All selected photographs are removed from photograph list |
 | Exceptions | No exceptions |
+| Rationale | User wants to delete an unwanted photograph of a book. |
 
 ## US08.03.01
 | UseCaseName |AddPhotograph   |
@@ -30,6 +31,7 @@
 | Postcondition | User is in "photograph list" screen, all photographs shown |
 | Basic flow | 1. Click View photographs button<br>2. Show the very first photograph attached<br>3. Left and right scroll buttons are provided for user to see next or previous photograph<br>4. Back button is provided to go back to book information screen |
 | Exceptions | 1.1 If no photographs attached to the book, "No photographs" should be displayed |
+| Rationale | User wants to view all the photographs of a book. |
 
 ## US09.01.01
 | UseCaseName | SpecifyLocation |
@@ -41,6 +43,7 @@
 | Postcondition | The geo location is specifies and visible to both owner and borrower |
 | Basic flow | 1. User click accept request button<br>2. Show a screen of a map and let the user to select a location<br>3. The user click a location and press done button<br>4. the geo location is uploaded |
 | Exceptions | 3.1 If no location is specified, give a message force the user to select location, or no location uploaded, or acceptance denied |
+| Rationale | User wants to denote the receiving location. |
 
 ## US09.02.01
 | UseCaseName | ViewLocation |
@@ -52,3 +55,4 @@
 | Postcondition | Show a screen with a map and with the reveiving location centered |
 | Basic flow | 1. User click view location button<br>2. Show a screen of a map with the receiving location on the center of the map, highlighted or tagged<br>3. A back button is provided for the user to go back
 | Exceptions | 3.1 If no location is specified, Show empty map, or diaplay "No location specified, please contact the book owner" |
+| Rationale | Borrower wants to know where to get the book. |

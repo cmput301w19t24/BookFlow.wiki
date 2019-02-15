@@ -4,20 +4,6 @@
 2. [US10.01.02](#US100102)
 3. [US10.02.01](#US100201)
 3. [US10.02.02](#US100202)
-## Format
-| UseCaseName |-------   |
-| ------: | :------ | 
-| Participating Actors | ------ |
-| Goal | ------ |
-| Trigger | ------ |
-| Precondition | ------ |
-| Postcondition | ------ |
-| Basic flow | ------ |
-| Exceptions | ------ |
-| Rationale | ------ |
-| Story Point | ------ |
-| Deliver Time | ------ |
-
 
 
 ## US10.01.01

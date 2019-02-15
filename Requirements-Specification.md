@@ -4,3 +4,4 @@
 ## [Use Case 04 05](/cmput301w19t24/BookFlow/wiki/Use-Case-0405)
 ## [Use Case 06 07](/cmput301w19t24/BookFlow/wiki/Use-Case-0607)
 ## [Use Case 08 09](/cmput301w19t24/BookFlow/wiki/Use-Case-0809)
+## [Use Case WOW](/cmput301w19t24/BookFlow/wiki/Use-Case-WOW)

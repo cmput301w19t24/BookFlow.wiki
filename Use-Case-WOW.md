@@ -26,10 +26,10 @@
 | UseCaseName | RateOwner |
 | ------: | :------ | 
 | Participating Actors | Borrower |
-| Goal | Owner can rate the owner in a scale of 0-5. |
-| Trigger | Owner click on the button to rate a owner. |
+| Goal | Borrower can rate the owner in a scale of 0-5. |
+| Trigger | Borrower clicks on the button to rate a owner. |
 | Precondition | The to-be-rated owner has lent a book to the borrower |
-| Postcondition | Borrower successfully add a rating to the owner. |
+| Postcondition | Borrower successfully adds a rating to the owner. |
 | Basic flow | 1. Borrower clicks on the "rate" button; <br> 2. Borrower enters the rating by touching stars; <br> 3. Borrower clicks the submit button.|
 | Exceptions | Borrower successfully adds a rating to the owner. |
 | Rationale | Borrower wants to rate a owner about the quality of the sharing. |

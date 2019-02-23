@@ -45,7 +45,7 @@ CELA Book Share:http://iguana.celalibrary.ca/iguana/www.main.cls?surl=CELA-books
 
 # License
     This is BookFlow, a book-tracking android app created for the course CMPUT 301.
-    Copyright (C) 2019  Jinming Wang, Justin Liew, Shengyao Lu and Yuhan Yi
+    Copyright (C) 2019  Jinming Wang, Justin Liew, Paul Liu, Shengyao Lu and Yuhan Yi
 
     This program is free software: you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by

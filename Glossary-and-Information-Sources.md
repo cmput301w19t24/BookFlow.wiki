@@ -4,15 +4,15 @@
 | :------------- |:--------------------- | 
 | BookFlow  | The name of the app. |
 | Login Page | A page that allows users to login. |
-| Search | Search for books and/or usernames by keyword. |
+| Search | Users can search for books and other users by entering keywords into a search bar. |
 |Book Search | Search for books by keyword. |
 |User Search | Search for users by keyword. |
 | User Profile  | A page that shows the basic information about a user, including username, <br>email, owned books and borrowed books. |
 | Book Description | The title, author and ISBN of a book|
-| Book Photograph| A photograph of a book that can be optionally add to the description of an owned book |
-| Book Status | The current status of a book, can be available, requested, accepted, or borrowed |
+| Book Photograph| A photograph of a book that can be optionally added to the description of an owned book |
+| Book Status | The current status of a book, it can be available, requested, accepted, or borrowed |
 | ISBN Code | A International Standard Book Number code that uniquely identifies a book.|
-| Barcode  | A Barcode on a physical copy of a book|
+| Barcode  | A barcode on a physical copy of a book|
 | Barcode Scan  | The barcode on a book can be scanned by the camera of the user's phone to get<br> information about the book or confirm a transaction between a User and Owner|
 | User      | A person using the app.  A User can be a Borrower and/or an Owner|
 | Borrower  |  A user of the app that can borrow books from Owners  |
@@ -22,12 +22,12 @@
 | Owner     | A user of the app who owns books, and can lend them out to Borrowers |
 | Owned Book | Book owned by a user.|
 | Lent Book | Book lent by a user. |
-| Request List | A list of books that are requested by other users. Owner can accept or reject a book.|
+| Request List | A list of books that have been requested by other users that an owner owns. Owner can then accept or reject a book.|
 | Borrow Request | A request to borrow book(s) from other users. |
-| Accept| Accept the borrow request from other users.|
-|Reject| Reject the borrow request from other users. |
-|Return| Action that return a book to its owner. |
-| Geo Location | The geographical location of something, can be specified on a map|
+| Accept| Owner has the choice to accept the borrow request from other users.|
+|Reject| Owner has the choice to reject the borrow request from other users. |
+|Return| Action that returns a book to its owner.  Returns the status of the book to available |
+| Geo Location | The geographical location of something, the coordinates of which can be specified on a map|
 | Meet Point | A geo location set by users to indicate the desired meet up place in order to borrow/return books.| 
 | Notification | A message that an Owner receives when one of their books has been requested, or a Borrower Receives<br> when one of their requests has been accepted |
 | Borrower Rating | The rating of a user that indicates their reputation as a Borrower , scaled from 0.0 - 5.0. |

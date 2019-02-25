@@ -18,7 +18,7 @@ Final Mark: 9/10
 
 - [x] Fix US10.01.02 goal.
 
-- [ ] Label the UI elements in your page.
+- [x] Label the UI elements in your page.
 
 # Part 3
 

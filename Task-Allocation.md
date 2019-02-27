@@ -37,6 +37,26 @@ This page records the task allocation among our team members.
 
 ## Part 3
 
+### Paul Liu (reup97)
+
+
+
+### Shengyao Lu (sluxsr)
+
+
+
+### Yuhan Ye (yyhnmn)
+* OO analysis and design
+* UML User class
+* User model class, Owner interface
+
+### Jinming Wang (jinming4)
+
+
+### Justin Liew (jliew)
+
+
+
 ## Part 4
 
 ## Part 5

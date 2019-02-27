@@ -44,8 +44,9 @@ This page records the task allocation among our team members.
 
 ### Shengyao Lu (sluxsr)
 * OO analysis and design
-
-
+* UML Review class
+* Review model class, test cases
+* some of user test cases
 
 ### Yuhan Ye (yyhnmn)
 * OO analysis and design

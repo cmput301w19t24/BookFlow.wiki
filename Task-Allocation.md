@@ -38,10 +38,12 @@ This page records the task allocation among our team members.
 ## Part 3
 
 ### Paul Liu (reup97)
+* OO analysis and design
 
 
 
 ### Shengyao Lu (sluxsr)
+* OO analysis and design
 
 
 
@@ -51,9 +53,11 @@ This page records the task allocation among our team members.
 * User model class, Owner interface
 
 ### Jinming Wang (jinming4)
+* OO analysis and design
 
 
 ### Justin Liew (jliew)
+* OO analysis and design
 
 
 

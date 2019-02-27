@@ -51,7 +51,8 @@ This page records the task allocation among our team members.
 ### Yuhan Ye (yyhnmn)
 * OO analysis and design
 * UML User class
-* User model class, Owner interface
+* Some of User model class, Owner interface
+* Some of User unit test
 
 ### Jinming Wang (jinming4)
 * OO analysis and design

@@ -37,6 +37,21 @@
 
 # Information Sources
 
+## Reuseable Statement
+
+Firebase Storage: https://firebase.google.com/docs/storage/
+
+Firebase Realtime Database: https://firebase.google.com/docs/database/
+
+Firebase ML Vision: https://firebase.google.com/products/ml-kit/
+
+Glide: https://github.com/bumptech/glide
+
+Robotium: https://github.com/RobotiumTech/robotium
+
+Espresso: https://developer.android.com/training/testing/espresso
+
+
 ## Competitive products:
 
 BookShare: https://www.bookshare.org/

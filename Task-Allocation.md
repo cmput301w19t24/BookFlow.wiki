@@ -83,4 +83,9 @@ This page records the task allocation among our team members.
 * BookDetailActivity, NotificationActivity, request/notification functionality and related layouts
 * Intent testing for related activities, model testing for related models
 
+### Yuhan Ye (yyhnmn)
+* Modified UML based on Feedback
+* SearchActivity and related layouts. 
+* intent testing, use case testing and fixed bugs
+
 ## Part 5

@@ -88,4 +88,8 @@ This page records the task allocation among our team members.
 * Basic Activity and Search Activity, with related layouts
 * Intent testing for related activities, model testing for related models
 
+## Issue Tracker Status
+
+![issue tracker](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/TrelloStatus-P4.png)
+
 ## Part 5

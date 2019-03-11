@@ -68,5 +68,8 @@ This page records the task allocation among our team members.
 * intent testing, use case testing and fixed bugs
 
 ### Paul Liu (reup97)
+* Modified UML based on Feedback
+* AddBookActivity, Util functions (Scan, AddPhoto, FirebaseIO), EditBookActivity, and related layouts. 
+* intent testing, use case testing and fixed bugs
 
 ## Part 5

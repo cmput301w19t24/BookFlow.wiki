@@ -40,8 +40,6 @@ This page records the task allocation among our team members.
 ### Paul Liu (reup97)
 * OO analysis and design
 
-
-
 ### Shengyao Lu (sluxsr)
 * OO analysis and design
 * UML Review class
@@ -64,5 +62,11 @@ This page records the task allocation among our team members.
 
 
 ## Part 4
+### Shengyao Lu (sluxsr)
+* Modified UML based on Feedback
+* MainActivity, LoginActivity, SignUpActivity, BorrowListActivity, and related layouts. 
+* intent testing, use case testing and fixed bugs
+
+### Paul Liu (reup97)
 
 ## Part 5

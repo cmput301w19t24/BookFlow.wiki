@@ -38,8 +38,8 @@ Total Mark: 10/10
 
 ### Address feedback
 
-[] Update UML diagram to agree with model
-[] fix testDeletePhoto unit test and refine other tests
+- [ ] Update UML diagram to agree with model
+- [ ] fix testDeletePhoto unit test and refine other tests
 
 # Part 4
 

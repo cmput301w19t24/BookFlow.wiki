@@ -78,4 +78,9 @@ This page records the task allocation among our team members.
 * UserProfileActivity, EditProfileActivity and related layouts
 * intent testing for above activities and fix bugs
 
+### Justin Liew (jliew)
+* Modified UML based on Feedback
+* BookDetailActivity, NotificationActivity, request/notification functionality and related layouts
+* Intent testing for related activities, model testing for related models
+
 ## Part 5

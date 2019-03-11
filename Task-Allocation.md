@@ -72,4 +72,10 @@ This page records the task allocation among our team members.
 * AddBookActivity, Util functions (Scan, AddPhoto, FirebaseIO), EditBookActivity, and related layouts. 
 * intent testing, use case testing and fixed bugs
 
+### Jinming Wang (jinming4)
+* Modify UML
+* Add Java Doc for User class
+* UserProfileActivity, EditProfileActivity and related layouts
+* intent testing for above activities and fix bugs
+
 ## Part 5

@@ -41,7 +41,12 @@ Total Mark: 10/10
 - [x] Update UML diagram to agree with model
 - [x] fix testDeletePhoto unit test and refine other tests
 
-# Part 4
+# Part 4 
+
+- [x] Insert features implemented in part 5. 
+- [ ] Complete reuse statement: mention which version we used. 
+Total Mark: 25/25
+
 
 
 

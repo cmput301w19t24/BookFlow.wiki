@@ -43,13 +43,17 @@ Firebase Storage: https://firebase.google.com/docs/storage/
 
 Firebase Realtime Database: https://firebase.google.com/docs/database/
 
-Firebase ML Vision: https://firebase.google.com/products/ml-kit/
+Firebase ML Vision: https://firebase.google.com/products/ml-kit/  
+firebase-auth:16.0.3 firebase-database:16.0.1 
 
-Glide: https://github.com/bumptech/glide
+Glide: https://github.com/bumptech/glide 
+glide:4.9.0 
 
-Robotium: https://github.com/RobotiumTech/robotium
+Robotium: https://github.com/RobotiumTech/robotium 
+robotium-solo:5.6.3 
 
-Espresso: https://developer.android.com/training/testing/espresso
+Espresso: https://developer.android.com/training/testing/espresso 
+espresso-core:3.0.2 
 
 
 ## Competitive products:

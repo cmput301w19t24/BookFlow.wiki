@@ -44,7 +44,7 @@ Total Mark: 10/10
 # Part 4 
 
 - [x] Insert features implemented in part 5. 
-- [ ] Complete reuse statement: mention which version we used. 
+- [x] Complete reuse statement: mention which version we used. 
 Total Mark: 25/25
 
 

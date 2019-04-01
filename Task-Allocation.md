@@ -121,3 +121,7 @@ This page records the task allocation among our team members.
 * Modified UML SearchActivity and Basic Activity
 * Basic Activity and Search Activity, with related layouts
 * Intent testing for related activities, model testing for related models
+
+## Issue Tracker Status part 5
+
+![issue tracker5](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/Trello5P.png)

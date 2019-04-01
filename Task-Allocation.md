@@ -101,8 +101,11 @@ This page records the task allocation among our team members.
 
 ### Paul Liu (reup97)
 * Modified UML based on Feedback
-* AddBookActivity, Util functions (Scan, AddPhoto, FirebaseIO), EditBookActivity, and related layouts. 
-* intent testing, use case testing and fixed bugs
+* Refactored and improved book-related activities, including BookDetailActivity, EditBookActivity etc.
+* Implemented push notifications, wrote related backend code
+* Release planning
+* Refactored model classes and notification-related Activities
+* Intent testing, use case testing and fixed bugs
 
 ### Jinming Wang (jinming4)
 * Modify UML

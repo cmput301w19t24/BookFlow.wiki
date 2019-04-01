@@ -14,19 +14,12 @@ To sign up, user needs to input username,password,e-mail address and phone numbe
 User main page.<br>
 Show list of user's books and user's borrowings.<br>
 
-![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/Notification.png)
+![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/final_pic_asset/Screenshot_1554149020.png)
 
 Notification page.<br>
 Show list of notifications. Each item shows the username and date of notifications.
 
 
-![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/isbnowner.png)
-
-Owner could hand over a book by scanning the book ISBN code and denoting the book as borrowed.<br>
-
-![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/isbnborrower.png)
-
-Borrower could receive an accepted book by scanning the book ISBN code and confirm he has borrowed it.<br>
 
 ![](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/final_pic_asset/Screenshot_1554144583.png)
 

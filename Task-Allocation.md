@@ -124,4 +124,4 @@ This page records the task allocation among our team members.
 
 ## Issue Tracker Status part 5
 
-![issue tracker5](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/Trello5P.png)
+![issue tracker5](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/TrelloP5.png)

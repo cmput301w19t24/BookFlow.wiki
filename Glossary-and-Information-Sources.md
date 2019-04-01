@@ -47,13 +47,22 @@ Firebase Storage: https://firebase.google.com/docs/storage/
 
 Firebase Realtime Database: https://firebase.google.com/docs/database/
 
+### User Authentication
+
+firebase-auth:16.0.3 firebase-database:16.0.1 
+
+### Back-end Server
+
+Firebase Cloud Functions: https://firebase.google.com/docs/functions/
+
+### Geographic Location
+
+Google Map: https://developers.google.com/maps/documentation/
+
 ### Barcode Scanner
 
 Firebase ML Vision: https://firebase.google.com/products/ml-kit/
 
-### User Authentication
-
-firebase-auth:16.0.3 firebase-database:16.0.1 
 
 ### Image Rendering
 

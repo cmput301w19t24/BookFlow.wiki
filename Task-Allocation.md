@@ -118,8 +118,11 @@ This page records the task allocation among our team members.
 * Intent testing for related activities, model testing for related models
 
 ### Yuhan Ye (yyhnmn)
-* Modified UML SearchActivity and Basic Activity
-* Basic Activity and Search Activity, with related layouts
+* Modified UML 
+* Modified storyboard
+* Modified UI for Search, Bookdetail
+* Add rating feature
+* Add filter feature
 * Intent testing for related activities, model testing for related models
 
 ## Issue Tracker Status part 5

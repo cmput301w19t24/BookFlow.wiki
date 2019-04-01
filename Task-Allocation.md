@@ -106,9 +106,11 @@ This page records the task allocation among our team members.
 
 ### Jinming Wang (jinming4)
 * Modify UML
-* Add Java Doc for User class
+* Add Java Doc for UserProfile, EditProfile, GoogleMap and WriteReview classes
 * UserProfileActivity, EditProfileActivity and related layouts
+* GoogleMapActivity and WriteReview Activity
 * intent testing for above activities and fix bugs
+* Making the video for the APP. 
 
 ### Justin Liew (jliew)
 * Modified UML based on Feedback

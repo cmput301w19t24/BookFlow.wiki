@@ -93,3 +93,29 @@ This page records the task allocation among our team members.
 ![issue tracker](https://github.com/cmput301w19t24/BookFlow/blob/master/doc/TrelloStatus-P4.png)
 
 ## Part 5
+### Shengyao Lu (sluxsr)
+* Modified UML based on Feedback and new code
+* MainActivity, LoginActivity, SignUpActivity, UserProfileActivity BasicActivity and fixed related layouts. 
+* implement in-app notifications
+* intent testing, use case testing and fixed bugs
+
+### Paul Liu (reup97)
+* Modified UML based on Feedback
+* AddBookActivity, Util functions (Scan, AddPhoto, FirebaseIO), EditBookActivity, and related layouts. 
+* intent testing, use case testing and fixed bugs
+
+### Jinming Wang (jinming4)
+* Modify UML
+* Add Java Doc for User class
+* UserProfileActivity, EditProfileActivity and related layouts
+* intent testing for above activities and fix bugs
+
+### Justin Liew (jliew)
+* Modified UML based on Feedback
+* BookDetailActivity, NotificationActivity, request/notification functionality and related layouts
+* Intent testing for related activities, model testing for related models
+
+### Yuhan Ye (yyhnmn)
+* Modified UML SearchActivity and Basic Activity
+* Basic Activity and Search Activity, with related layouts
+* Intent testing for related activities, model testing for related models

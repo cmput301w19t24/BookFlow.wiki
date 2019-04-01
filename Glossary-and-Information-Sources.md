@@ -39,18 +39,35 @@
 
 ## Reuseable Statement
 
+### Image Cloud Storage
+
 Firebase Storage: https://firebase.google.com/docs/storage/
+
+### Database
 
 Firebase Realtime Database: https://firebase.google.com/docs/database/
 
-Firebase ML Vision: https://firebase.google.com/products/ml-kit/  
+### Barcode Scanner
+
+Firebase ML Vision: https://firebase.google.com/products/ml-kit/
+
+### User Authentication
+
 firebase-auth:16.0.3 firebase-database:16.0.1 
 
+### Image Rendering
+
 Glide: https://github.com/bumptech/glide 
-glide:4.9.0 
+version: glide:4.9.0
+
+### Image Cropping
+
+Android Image Cropper: https://github.com/ArthurHub/Android-Image-Cropper
+
+### Testing
 
 Robotium: https://github.com/RobotiumTech/robotium 
-robotium-solo:5.6.3 
+versioin: robotium-solo:5.6.3 
 
 Espresso: https://developer.android.com/training/testing/espresso 
 espresso-core:3.0.2 
